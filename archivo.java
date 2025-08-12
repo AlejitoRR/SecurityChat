@@ -1,8 +1,9 @@
 public void main(){
     system.out.println("holiwis :)");
 }
-//HOLIS
-
+//funciona para mi
+//gracias tqm
 public void main(){
     system.out.println("bolivar city :)");
 }
+
